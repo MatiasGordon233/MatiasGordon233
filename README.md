@@ -14,7 +14,7 @@
   <a href="mailto:matiasgordon23@gmail.com">
     <img src="https://img.shields.io/badge/Email-matiasgordon23@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.linkedin.com/in/TU_LINKEDIN">
+  <a href="https://www.linkedin.com/in/matiasgordon23/">
     <img src="https://img.shields.io/badge/LinkedIn-Matias%20Gordon-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
